@@ -1,0 +1,11 @@
+Quadratic resultant, gauge and coordinate scaling, shifted coefficients PASS
+1 2
+2 7
+3 12
+4 17
+5 22
+6 27
+7 32
+8 37
+9 42
+Square case PASS

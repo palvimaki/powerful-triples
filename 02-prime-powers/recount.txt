@@ -1,0 +1,15 @@
+count 4096 16 0 pass
+count 262144 64 0 pass
+count 16777216 256 0 pass
+count 1073741824 1024 1 pass
+count 68719476736 4096 2 pass
+count 4398046511104 16384 3 pass
+count 281474976710656 65536 4 pass
+count-wider 4096 32 0 pass
+count-wider 262144 181 0 pass
+count-wider 16777216 1024 3 pass
+count-wider 1073741824 5792 14 pass
+count-wider 68719476736 32768 57 pass
+count-wider 4398046511104 185363 242 pass
+count-wider 281474976710656 1048576 986 pass
+All 14 counts confirmed.

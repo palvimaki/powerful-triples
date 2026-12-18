@@ -1,0 +1,21 @@
+SymPy 1.14.0
+Squared Wronskian frame and parameter exponents pass
+Shared zero and pole examples pass 1060
+Contact orders 1 through 80 pass
+Algebra in sections 5 and 6 passes
+First degree possibilities (e,D,m,minimum count of triple roots) [(3, 13, 5, 5), (4, 18, 7, 6), (5, 21, 8, 5), (5, 23, 9, 7), (6, 26, 10, 6), (6, 28, 11, 8)]
+r = 3 N = 64 q = 577 entries = [332667, 332928, 332929] width = 262
+r = 4 N = 32 q = 7716 entries = [59512500, 59535872, 59536656, 59541075] width = 28575
+r = 5 N = 16 q = 2291 entries = [5248681, 5248800, 5250987, 5253125, 5256576] width = 7895
+Quadratic resultant, gauge and coordinate scaling, shifted coefficients PASS
+1 2
+2 7
+3 12
+4 17
+5 22
+6 27
+7 32
+8 37
+9 42
+Square case PASS
+All finite checks passed. They do not prove the infinite results.

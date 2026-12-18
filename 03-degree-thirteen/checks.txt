@@ -1,0 +1,10 @@
+Seven points. Common divisor verified: (k - 1)**24*(k**2 + k + 1)**3*(4*k**2 + 7*k + 4)**6/4096
+Five points, first arrangement. Coprime resultants of degrees 24 29
+Five points, second arrangement. 324 terms verified. The sum is exactly d^3.
+Rational test. Removed (x + 1)**20 remaining degree 9 no root modulo 13
+Rational test. Removed x**24 remaining degree 26 no root modulo 11
+S and A. All four tests verified.
+C and two S. One double root.
+Two T and A. Common divisor verified.
+Point degree 1 through degree 13 pairs [(9, 7), (13, 10)] simple sites 2
+Point degree 2 through degree 18 pairs [(13, 5), (18, 7)] simple sites 0
