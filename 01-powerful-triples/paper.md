@@ -1,6 +1,6 @@
 # Powerful triples and the fifth root
 
-16 December 2026. Research draft prepared with OpenAI Codex (GPT-6).
+Draft of 16 December, revised 18 December 2026. OpenAI Codex (GPT-6).
 
 ## Result and limits
 
@@ -17,10 +17,9 @@ Thus no formula can produce infinitely many distinct triples with \(H^5<A\) unde
 This argument gives no cutoff for individual exceptions.
 The argument leaves the fourth-root prediction open for general triples.
 
-**Unconditional claim.** Take three distinct polynomials of degree \(d>0\). Assume every root has multiplicity at least two.
+**Unconditional claim.** Take three distinct complex polynomials in one variable of degree \(d>0\). Assume every complex root has multiplicity at least two.
 Let \(e\) be the largest degree of their differences. Then \(d<5e\).
-This excludes an infinite solution from three polynomials that always give powerful values at large integer inputs.
-The argument does not cover every selection of special inputs.
+If three fixed polynomials give powerful values at every large integer, evaluating them at the same integer cannot yield infinitely many distinct triples with \(H^5<A\). The argument leaves open formulas that give powerful values only on special subsequences.
 
 **Direct check.** I found zero hits among all 9,330,124,695 powerful integers through \(2^{64}-1\).
 The finite calculation plays no role in the proof.
@@ -156,23 +155,24 @@ This proves the unconditional claim.
 
 ### Integer polynomials at every large input
 
-Suppose an integer polynomial \(F\) gives powerful positive integers for every sufficiently large integer input.
-Then every complex root of \(F\) has multiplicity at least two.
+Suppose a polynomial \(F\) gives powerful positive integers at all large integer inputs.
+Every complex root of \(F\) must have multiplicity at least two.
+Interpolation gives rational coefficients. Multiplying by the square of a common denominator preserves powerful values and root orders, so we may assume integer coefficients.
 
 Otherwise \(F=UV\) has a nonconstant irreducible integer factor \(U\) of multiplicity one.
 Infinitely many primes divide values of \(U\).
-To see this, suppose they all divide a fixed positive product \(P\).
+To see this, suppose they all divide a fixed integer \(P\ge2\).
 Choose \(r\) with \(U(r)\ne0\).
 The quotient \(U(r+P U(r)t)/U(r)\) is an integer polynomial congruent to one modulo \(P\).
 For large \(t\), its absolute value exceeds one. Any prime factor gives a contradiction.
 
 Choose such a prime \(p\) outside the prime divisors of the resultants of \(U\) with \(U'\) and \(V\).
-At a root \(r\) modulo \(p\), both \(U'(r)\) and \(V(r)\) are units.
+At a root \(r\) of \(U\) modulo \(p\), both \(U'(r)\) and \(V(r)\) are units.
 Exactly one residue of \(j\) modulo \(p\) gives \(p^2\mid U(r+jp)\).
 Every other choice gives arbitrarily large inputs where \(p\) divides \(F\) exactly once.
 
-Now suppose three integer polynomials always give powerful values for large inputs.
-An unbounded sequence of distinct successful triples forces equal degrees and leading coefficients, since the ratios tend to one.
+Now apply this to three polynomials evaluated at the same large integers.
+Infinitely many distinct triples with \(H^5<A\) force equal degrees and leading coefficients, since the ratios tend to one.
 The largest difference grows proportionally to the input raised to \(e\).
 The fifth-root test would require \(5e\le d\), contradicting section 1.
 
@@ -181,13 +181,13 @@ The fifth-root test would require \(5e\le d\), contradicting section 1.
 Assume [Theorem A of OpenAI's December 11 preprint](https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex#L253-L267)
 for rational points on the following surface and smooth projective curves over \(\mathbf Q\).
 Use the reduced divisors specified below.
-For each fixed rational \(\varepsilon>0\) and big line bundle \(L_0\), assume the following bound outside a proper closed subset.
+For each fixed rational \(\varepsilon>0\) and big line bundle \(L_0\), assume the following bound outside a proper closed subset containing \(D\).
 \[
  h_{K_X+D}(x)\le N^{(1)}(D,x)+\varepsilon h_{L_0}(x)+O(1).      \tag{2}
 \]
 Here \(N^{(1)}\) counts \(\log p\) once for each prime of contact with the divisor.
 Use the field \(\mathbf Q\) and degree bound one. The discriminant term then vanishes.
-We may omit finitely many fixed primes.
+Compute contact by reduction on fixed smooth models outside finitely many omitted primes.
 [Andrew Sutherland reports successful formal checks](https://math.mit.edu/~drew/vojta/).
 He separates those checks from matching the formal statements to the paper.
 I use (2) as an explicit assumption. I have not formally verified this new argument.
@@ -211,7 +211,7 @@ The height difference gives
 \[
  h_E=(L-\log G)-\log(H/(GJ))+O(1)=\nu+\log J+O(1).
 \]
-Outside fixed bad primes, contact with \(E\) requires \(p\mid J\).
+Blow up the same section over the integers. Away from bad primes, \([A/G:B/G:C/G]\) reduces to \(P\) exactly when \(p\mid J\). These are the primes of contact with \(E\).
 Contact with a coordinate line requires \(p\mid ABC\).
 Each prime in \(ABC\) occurs at least twice.
 Thus
@@ -437,7 +437,7 @@ Expanding the square gives
 \[
  |Dr^2-q^2|\le 2\sqrt{Dq}+D/q.
 \]
-Add these two bounds. For \(q\ge16\) we obtain
+For all sufficiently large \(N\) we have \(q\ge16\). Adding the bounds gives
 \[
  H\le 2(\sqrt8+\sqrt{27})\sqrt q+35/q<17\sqrt q\le17C^{1/4}.
 \]
@@ -506,7 +506,7 @@ This contradiction proves the claim.
 
 ### What any fifth-root formula would need
 
-A successful infinite family must use infinitely many different primes with odd exponents across its terms.
+For fixed \(M>0\), an infinite family with \(H\le M C^{1/5}\) must use infinitely many different primes with odd exponents across its terms.
 A finite set of such primes gives only finitely many squarefree parts.
-Apply the claim with \(\eta=1/20\).
+Apply the claim with \(\eta=1/40\). For \(C\ge M^{40}\), we have \(M C^{1/5}\le C^{9/40}= C^{1/4-\eta}\).
 For example, a formula using only squares times one of finitely many fixed multipliers cannot succeed.

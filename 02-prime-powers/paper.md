@@ -1,6 +1,6 @@
 # Prime powers and short intervals
 
-16 December 2026. Research draft prepared with OpenAI Codex (GPT-6).
+Draft of 16 December, revised 18 December 2026. OpenAI Codex (GPT-6).
 
 ## The question
 
@@ -21,7 +21,7 @@ Using the arithmetic assumption in section 2, section 6 gives
 \]
 It also reduces any failure of the upper endpoint to a specific polynomial problem.
 
-**A counting law.** Remove the largest square factor from each entry. Fix three distinct remainders.
+**A counting law.** Divide each entry by its largest square factor. Fix three distinct squarefree remainders.
 Count such powerful triples with \(X\le C\le2X\) and \(H\le W=X^\gamma\) for fixed \(1/4<\gamma<1/2\).
 Section 8 gives an unconditional formula.
 \[
@@ -44,7 +44,7 @@ This covers arbitrary strictly increasing positive triples. Powerful triples hav
 This still allows arbitrary primes with exponents two, four, five, six and higher.
 Section 1 gives matching examples. The lower bound also holds along every powerful sequence with \(\log P_3=o(\log C)\).
 
-**Test for a counterexample.** Fix \(\delta>0\). An infinite powerful family with \(H\le C^{1/4-\delta}\)
+**Test under (A).** Fix \(\delta>0\). An infinite powerful family with \(H\le C^{1/4-\delta}\)
 must eventually have \(P_3\ge C^{4\delta-\varepsilon}\) for each fixed \(\varepsilon>0\).
 For instance, an exponent of \(0.24\) would require at least \(C^{0.04-\varepsilon}\).
 This necessary condition leaves the existence question open.
@@ -54,7 +54,7 @@ In \(8,9,16\), only \(2^3\) contributes to \(P_3\). A higher power of two in ano
 
 ## 1. An exact law with fixed prime patterns
 
-Write each integer uniquely as \(b x^2\), with \(b\) squarefree.
+Write each positive integer uniquely as \(b x^2\), with \(b\) squarefree and \(x\) a positive integer.
 It is the product of primes with odd exponent. Fix any finite list of allowed \(b\) containing at least \(r\) distinct entries.
 Among groups of \(r\ge2\) distinct powerful integers from this list, let \(C\) be the largest and \(H\) the width.
 Then
@@ -100,11 +100,11 @@ therefore allows only finitely many such approximations. This proves the formula
 
 Use the rational point case of [OpenAI, Theorem A, December 11](https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/build/main.tex#L253-L267).
 For a smooth projective variety over the rationals, take a reduced normal crossings divisor \(D\) and a big line bundle \(L_0\).
-For each rational \(\eta>0\), assume outside a proper closed subset that
+For each rational \(\eta>0\), assume the following for rational points outside a proper closed subset containing \(D\).
 \[
  h_{K_X+D}\le N^{(1)}(D)+\eta h_{L_0}+O(1).                         \tag{1}
 \]
-The count adds \(\log p\) once for each prime of contact outside fixed bad primes.
+The truncated count adds \(\log p\) just once per prime of contact outside fixed bad primes. Counting multiplicities would not suffice.
 The discriminant term vanishes over the rationals.
 [Andrew Sutherland reports successful formal checks](https://math.mit.edu/~drew/vojta/).
 He distinguishes those checks from matching the formal statements to the paper.
@@ -156,7 +156,7 @@ Choose a fixed rational \(0<2\eta<\varepsilon\) to force the sequence into the e
 Since \(G\le H\), the points have unbounded height \(L-\log G\ge\nu\).
 One irreducible plane curve therefore contains infinitely many distinct rational points from the sequence.
 It is defined over the rationals because distinct conjugate curves meet only finitely often.
-Remove singular points and pass to its smooth normalization \(Y\).
+Discard the finitely many singular points. The map from the smooth normalization \(Y\) is an isomorphism over the smooth locus, so the remaining points lift to rational points.
 None of the coordinate pairs are proportional. A constant ratio would tend to one and force equality.
 
 Let \(d\) denote the degree of the pulled back line bundle.
@@ -180,7 +180,7 @@ Pass to limits
        \rho_j=\lim\frac{p_j}{t}\quad(j=1,3).
 \]
 These ratios are bounded since \(dt+o(t)\ge\nu>3L/4\) and \(P_j\le ABC\).
-Then \(L/t\to d+\lambda\), so (3) gives
+Since \(L/t\to d+\lambda\), the term \(\varepsilon L/t\) in (3) tends to \(\varepsilon(d+\lambda)>0\). Thus
 \[
                 4m\theta>3(d+\lambda)+3\rho_1+\rho_3.             \tag{4}
 \]
@@ -314,7 +314,7 @@ Assume (1). If \(\alpha_3<1/4\), the following three complex polynomials must ex
 They are distinct, of the same degree \(D\), with nonzero constant terms. Every root has multiplicity at least two.
 
 Their first \(m\) coefficients agree at each end. In symbols, \(F_i-F_0=z^m Q_i\), with \(\deg Q_i\le e=D-2m\).
-Here \(m\) is the common contact order at zero and infinity.
+At each end \(m\) is the minimum vanishing order of the pairwise differences. At infinity use the reversed polynomials \(z^D F_i(1/z)\).
 
 Their degrees and number \(u\) of distinct roots of multiplicity exactly three in at least one polynomial obey
 \[
@@ -328,7 +328,7 @@ These are necessary conditions. I have no such example. Excluding them in every 
 
 Choose an infinite powerful sequence with \(H\le C^{1/4-\delta}\) for some \(\delta>0\).
 Repeat sections 2 and 3 without the prime penalties in (3) and (4).
-Indeed \(R^2\le ABC\) here and \(4\nu\ge(3+4\delta)L\). We do not assume \(P_3=1\).
+Here \(R^2\le ABC\) and \(4\nu\ge(3+4\delta)L\), giving the positive margin \(4\delta(d+\lambda)\) in the limit. No condition on \(P_3\) is needed.
 Thus \(k=1,2\), \(0<\theta\le k\), \(km\le d\), and
 \[
                        4m\theta>3(d+\lambda).
@@ -441,7 +441,7 @@ Combining this with \(D>4e\) requires \(e\ge3\) and \(D\ge13\).
 
 **Smallest case.** If the reduction produces \(D=13\), then \(k=2\) by parity.
 The two contacts exhaust the zeros of \(R_*\) since \(2(5m-3)=4D-8\).
-Any added common zero would make all leading and linear coefficients vanish there, forcing another zero of \(R_*\).
+At an added common zero all orders are at least two. Both leading and linear coefficients vanish and the constant terms are regular, forcing another zero of \(R_*\).
 Thus \(a=0\) in the reduction. Before changing coordinates we already have rational forms with the required quadratic contact.
 
 **Why the lower endpoint is strict.** If \(\alpha_3\le1/5\), choose the initial sequence tending to that limit.
@@ -500,7 +500,7 @@ All entries equal \(T^b+O(T^{b-1})\).
 
 Fix \(r\ge2\) distinct positive squarefree parts \(b_i\), using each once.
 Put \(n=r-1\), \(\beta=(r-2)/(2(r-1))\).
-Choose \(0<\delta<1/(2n)\). Fix any nonzero polynomial \(F\) in \(r\) variables, including the constant one.
+Choose \(0<\delta<1/(2n)\). Fix a nonzero real or complex polynomial \(F\) in \(r\) variables, possibly constant.
 Count increasing powerful groups of these parts with
 \[
            X\le C\le2X,\qquad H\le W=X^{\beta+\delta},\qquad
@@ -595,6 +595,7 @@ This polynomial is nonzero and of bounded degree.
 The map \(T\) is invertible, and substituting nonzero multiples of distinct squared variables preserves nonzero polynomials.
 Normalize its coefficient vector to length one.
 Every subsequence has a further subsequence converging in coefficients to a nonzero polynomial.
+Its real zero set has measure zero, since its real or imaginary part is a nonzero real polynomial.
 The cells centered at its varying zeros in the box occupy volume tending to zero along that further subsequence.
 Indeed, outside the limiting zero set the polynomials stay nonzero in a neighborhood, while cell diameters shrink.
 Bounded convergence gives the assertion. This argument applies along every subsequence.

@@ -1,5 +1,5 @@
 Can three powerful numbers get closer?
-Research draft of 16 December 2026
+Research draft of 16 December 2026, revised 18 December 2026
 
 Open Degree-Thirteen.pdf first. Page 1 gives the result and scope.
 Pages 2 to 9 exclude the degree thirteen case with two real contacts.
@@ -48,6 +48,8 @@ Limits of verification
 
 These are exact polynomial checks. They do not prove the translation of
 the mathematical hypotheses into those polynomial equations.
-Automated reviews covered selected arguments in the paper.
+An automated mathematical review considered the full original draft.
+The revision explains a division in the first arrangement and how to
+choose the common square in the degree eighteen construction.
 The paper has had no human peer review or formal proof verification.
 The sources linked on page 15 do not verify the results in this paper.
