@@ -58,7 +58,7 @@ for i,p in enumerate(rd.pages):
     c.drawRightString(w-margin,h-36,'RESEARCH DRAFT')
     c.setFillColor(HexColor('#42596D'))
     c.setFont('Helvetica',8.4)
-    c.drawString(margin,31,'16 December 2026     /     For independent review')
+    c.drawString(margin,31,'Revised 18 December 2026     /     For independent review')
     c.setFont('Helvetica-Bold',8.4)
     c.drawRightString(w-margin,31,str(i+1)+'   /   '+str(len(rd.pages)))
     if i == 6:

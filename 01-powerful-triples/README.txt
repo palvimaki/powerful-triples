@@ -1,5 +1,5 @@
 Powerful triples and the fifth root
-Research draft of 16 December 2026
+Research draft of 16 December 2026, revised 18 December 2026
 
 Open Powerful-Triples.pdf for the proof, sources and examples.
 The key claim about all integers assumes inequality (2).
@@ -50,7 +50,8 @@ This creates body.tex and body.pdf and replaces Powerful-Triples.pdf.
 Scope of checks
 
 The full search was repeated. All counts and records agreed.
-Automated reviews covered portions of sections 1 through 4.
-They did not cover the later improvement to the exponent, the argument
-about polynomial inputs or sections 5 through 7.
+An automated mathematical review considered the full original draft.
+The revision clarifies the polynomial hypotheses and the final argument
+for every fixed multiplier. See the repository overview for the limits
+of these checks.
 The paper has had no human peer review or formal proof verification.

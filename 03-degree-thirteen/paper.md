@@ -1,6 +1,6 @@
 # Can three powerful numbers get closer?
 
-16 December 2026. Research draft prepared with OpenAI Codex (GPT-6).
+Draft of 16 December, revised 18 December 2026. OpenAI Codex (GPT-6).
 
 ## What changed
 
@@ -261,8 +261,8 @@ Thus \(c\ne d\). Rescale \(t\) to make \(c-d=1\), renormalizing the cubics to be
 
 Now \(B+D=C-A=-2t^2+(2c-1)t\).
 Write \(B=r(1+u t)^2,\ D=-r(1+v t)^2\).
-We have \(r\ne0,\ u\ne v\).
-With \(q=r(u-v)=c-1/2,\ s=q(u-v)\ne0,\ p=qu\), this gives
+The quadratic coefficient gives \(r(u-v)(u+v)=-2\), so \(q=r(u-v)\) and \(s=q(u-v)\) are nonzero.
+The linear coefficient gives \(q=c-1/2\). Set \(p=qu\). Then \(2p-s=q(u+v)=-2\), and
 \[
  B=(pt+q)^2/s,\quad D=-((p-s)t+q)^2/s,\quad p=s/2-1 .
 \]
@@ -286,7 +286,7 @@ The two resultants have degrees 24 and 29. The accompanying check reproduces the
 ### How to check these eliminations
 
 For a fixed \(c\), two polynomials in \(s\) with a shared finite root force the determinant of their Sylvester matrix to vanish.
-This implication still holds if a leading coefficient vanishes at that \(c\).
+Even if a leading coefficient vanishes at that \(c\), the column of descending powers of the root ending in 1 lies in the kernel of the original matrix evaluated there.
 Thus the computation uses only a necessary condition, and does not discard special parameter values.
 The greatest common divisor can be calculated by repeated division over the rational numbers.
 
@@ -338,7 +338,7 @@ Thus \(d=0\), a contradiction. This excludes the second arrangement and finishes
 Say a monic polynomial \(f(t)\) of degree \(d\) has reverse polynomial \(f^*(z)=z^d f(1/z)\).
 Contact of order at least \(m\) at infinity means agreement modulo \(z^m\) for the reverse polynomials.
 
-**Lemma.** Take three distinct monic polynomials of degree \(d=2r+1\) with this agreement.
+**Lemma.** Take three distinct monic polynomials over \(\mathbb C\) of degree \(d=2r+1\) with this agreement.
 Suppose each has just one root of odd multiplicity, and at least one such multiplicity exceeds one.
 Then \(4m\le3d-1\).
 
@@ -579,7 +579,7 @@ A quadratic source of degree eighteen remains open.
 For rational forms of degree eighteen with the stated properties at a real quadratic irrational \(\xi\), take infinitely many reduced fractions with \(|p/q-\xi|<q^{-2}\).
 After a common choice of sign, the values at \((p,q)\) are positive for large \(q\).
 They are distinct except at finitely many parameters.
-Clearing denominators and multiplying by one fixed square makes them powerful, since every factor occurs at least twice.
+Clear denominators together. In each integral form, every nonconstant irreducible factor occurs at least twice. Let \(S\) be the product of the primes dividing the content (the gcd of the coefficients) of any of the three forms. Multiplying all three values by \(S^2\) now makes them powerful.
 Their size is comparable to \(q^{18}\) and their width is \(O(q^4)\). This would give \(\alpha_3\le2/9\).
 
 ### The rational construction

@@ -1,5 +1,5 @@
 Prime powers and short intervals
-Research draft of 16 December 2026
+Research draft of 16 December 2026, revised 18 December 2026
 
 Read Prime-Powers.pdf first. Page 1 gives the main results and limits.
 The source is paper.md. Sections 1, 4 and 7 need no new arithmetic assumption.
@@ -46,8 +46,8 @@ The typesetter can change line breaks and file metadata between versions.
 
 Review scope
 
-Automated reviews covered parts of the arithmetic bound, the square root
-calculation, the polynomial reduction and the counting law.
-The strict lower endpoint and the construction from rational forms
-received no separate full review.
+An automated mathematical review considered the full original draft.
+The revision spells out the truncated arithmetic assumption, strict
+limit inequalities and the polynomial exclusion in the counting law.
+The computations were checked separately.
 The paper has had no human peer review or formal proof verification.
